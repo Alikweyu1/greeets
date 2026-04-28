@@ -1,0 +1,5 @@
+{
+    "require": {
+        "nwidart/laravel-menus": "^7.0"
+    }
+}
